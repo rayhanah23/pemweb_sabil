@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Laporan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="bodyLaporan">
+
+<header>
+    <h1>Form Laporan Warga</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="laporan.html">Buat Laporan</a>
+</nav>
+
+<div class="container">
+
+    <form id="formLaporan">
+
+        <label>Nama Lengkap</label>
+        <input type="text" id="nama">
+
+        <label>NIK</label>
+        <input type="text" id="nik">
+
+        <label>No HP</label>
+        <input type="text" id="hp">
+
+        <label>Alamat</label>
+        <textarea id="alamat"></textarea>
+
+        <label>Jenis Laporan</label>
+        <select id="jenis">
+            <option value="">Pilih</option>
+            <option>Laporan MBG</option>
+            <option>Laporan KDMP</option>
+            <option>Laporan Proyek PSN</option>
+        </select>
+
+        <label>Isi Laporan</label>
+        <textarea id="isi"></textarea>
+
+        <label>Upload Foto Bukti</label>
+        <input type="file" id="foto" accept="image/*">
+
+        <label>Tanggal Laporan</label>
+        <input type="date" id="tanggal">
+
+        <button type="submit" id="submitBtn">
+            Kirim Laporan
+        </button>
+
+    </form>
+
+    <p id="error"></p>
+
+    <div id="hasil"></div>
+    
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
